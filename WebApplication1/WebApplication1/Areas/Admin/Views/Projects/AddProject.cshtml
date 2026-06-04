@@ -1,0 +1,29 @@
+﻿
+@model AddProjectVM
+
+<div class="card shadow mb-4">
+    <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold text-primary">DataTables Example</h6>
+    </div>
+    <div class="card-body">
+<form method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label>Title</label>
+        <input asp-for="Title" class="form-control" id="exampleInputEmail1">
+        <span asp-validation-for="Title" style="margin-top:5px; color:red;"></span>
+    </div>
+    <div class="form-group">
+          <label>Job</label>
+          <input asp-for="Job" class="form-control" id="exampleInputEmail1">
+          <span  asp-validation-for="Job" style="margin-top:5px; color:red;"></span>
+    </div>                  
+    <div class="form-group">
+          <label>Image</label>
+          <input asp-for="Photo" class="form-control" id="exampleInputEmail1">
+          <span asp-validation-for="Photo" style="margin-top:5px; color:red;"></span>
+    </div>
+   
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+    </div>
+</div>
